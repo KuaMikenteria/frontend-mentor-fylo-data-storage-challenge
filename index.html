@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Frontend Mentor | Fylo data storage component</title>
+  </head>
+  <body>
+    <main class="container">
+      <section class="fylo-section">
+        <div class="heading">
+          <img class="main-logo" src="images/logo.svg" alt="flyo logo" />
+          <div class="icons">
+            <img
+              class="images"
+              src="images/icon-document.svg"
+              alt="icon-document"
+            />
+            <img
+              class="images"
+              src="images/icon-folder.svg"
+              alt="icon-folder"
+            />
+            <img
+              class="images"
+              src="images/icon-upload.svg"
+              alt="icon-upload"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="statistics">
+        <p>
+          You&apos;ve used <span id="usedValue">815</span> GB of your storage
+        </p>
+
+        <input type="range" id="slider" min="0" max="1000" value="815" />
+
+        <div class="limit">
+          <p>0 GB</p>
+          <p>1000 GB</p>
+        </div>
+
+        <div class="remains">
+          <span id="leftValue">185</span> <span class="gb-left">GB Left</span>
+        </div>
+        <div class="pointer"></div>
+      </section>
+    </main>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by
+      <a
+        href="https://www.frontendmentor.io/profile/KuaMikenteria"
+        target="_blank"
+        >Kritikomento</a
+      >
+      &copy 2026.
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
